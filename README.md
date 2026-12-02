@@ -10,7 +10,7 @@ I loved riding this thing back in the day. I want to use the skills I've picked 
 
 ## Why a repo
 
-The Xtreme is long out of production. The only public information is scattered across forum posts from 2015 to 2019. This repo collects it in one place, with a source for every claim, and adds new work as it's done.
+The Xtreme is long out of production, and the system isn't well documented beyond a few forum posts here and there. My goal is to compile that information in one place, with a source for every claim, and to document what I learn about the system as I go.
 
 > ⚠️ **Safety:** this project involves a 14S lithium-ion pack (up to ~58V), high-current electronics, and a self-balancing vehicle that throws you if it cuts out. Faults can cause fire, injury or death. Everything here is provided as-is, with no warranty. You are responsible for your own build. See [docs/safety.md](docs/safety.md).
 
