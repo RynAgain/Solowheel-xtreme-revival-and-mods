@@ -2,6 +2,14 @@
 
 Keeping the 2015 Inventist **Solowheel Xtreme** electric unicycle alive: battery rebuild, a USB-C charging conversion to replace the magnetic charge port, 3D-printed replacement pads and handle, and the first documented look at the control board.
 
+## Background
+
+I own a Solowheel Xtreme, and right now it's in rough shape: the handle is gone, the pads are broken, the magnetic charge port has melted (it took two chargers with it), and the battery is flat.
+
+I loved riding this thing back in the day. I want to use the skills I've picked up over the years in electronics, CAD and 3D printing to bring it back to life, and to add some mods along the way, starting with a USB-C charge port to replace the one that melted.
+
+## Why a repo
+
 The Xtreme is long out of production. The only public information is scattered across forum posts from 2015 to 2019. This repo collects it in one place, with a source for every claim, and adds new work as it's done.
 
 > ⚠️ **Safety:** this project involves a 14S lithium-ion pack (up to ~58V), high-current electronics, and a self-balancing vehicle that throws you if it cuts out. Faults can cause fire, injury or death. Everything here is provided as-is, with no warranty. You are responsible for your own build. See [docs/safety.md](docs/safety.md).
